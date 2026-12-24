@@ -6,7 +6,7 @@
 
 *SwaVid product engineering challenge, Scenario B.*
 
-[**Watch the walkthrough (5 min)**](https://www.loom.com/share/156450f60fc14bbebd4cb16f77839e40) · [Run it](#run-it) · [Design](#system-design) · [Schema](#schema) · [Findings](#findings) · [Limitations](#limitations)
+[**Try the live demo**](https://by-two-alpha.vercel.app) · [**Watch the walkthrough (5 min)**](https://www.loom.com/share/156450f60fc14bbebd4cb16f77839e40) · [Run it](#run-it) · [Design](#system-design) · [Schema](#schema) · [Findings](#findings) · [Limitations](#limitations)
 
 <a href="https://www.loom.com/share/156450f60fc14bbebd4cb16f77839e40"><img src="https://cdn.loom.com/sessions/thumbnails/156450f60fc14bbebd4cb16f77839e40-58a88fdf958d3623.gif" alt="Watch the By Two walkthrough on Loom" width="480"></a>
 
@@ -137,7 +137,7 @@ Play **Normal day**, then **Lab goes quiet**. Press **Do it for me** to watch, o
 - **Everything is synthetic.** The orders, people and times are made up. Stakeholder views came from AI role-play. No lab staff or patients were interviewed.
 - **The main assumption is untested.** If warnings reach the desk too late, this won't help. Better estimates at registration would come first.
 - **Logins are for the demo.** Anyone can act as D1 or D2. A pilot needs real logins, recipient checks and a trusted release feed.
-- **One shared shift.** Everyone using the same server shares one demo, and **Start over** resets it for all of them.
+- **One shared shift.** Everyone on the live demo shares it, and **Start over** resets it for all of them.
 - **Narrow scope.** One lab, one repeat per case and one combined report per order. A disputed case is settled outside the app.
 
 **With five more hours:** watch a real desk handover, time the extra entry work, and compare missed callbacks with a paper register.

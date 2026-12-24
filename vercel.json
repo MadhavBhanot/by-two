@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
+  "regions": ["bom1"],
   "functions": { "api/index.ts": { "includeFiles": "server/schema.sql" } },
   "rewrites": [{ "source": "/(api|demo)/:path*", "destination": "/api" }]
 }
